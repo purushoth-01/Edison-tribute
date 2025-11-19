@@ -114,7 +114,7 @@ font-size: 1.4em;
 }
 @media(width <= 480px){
     header{
-        font-size: 0.6em;
+        font-size: 0.5em;
     }
     main{
         grid-template-columns: repeat(1,1fr);
